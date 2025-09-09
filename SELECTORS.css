@@ -1,0 +1,24 @@
+#education{
+    color:rgb(9, 8, 9);
+}
+.selector{
+    color:chartreuse;
+}
+h1{
+    color:black;
+    padding: 20px 30px 20px 30px;
+    border:3px solid rgb(11, 7, 208);
+    background-color: rgb(249, 247, 247);
+    margin:20px 30px 20px 30px;
+}
+p{
+    color:green;
+}
+*{
+    background-color: aqua;
+}
+body{
+    border:5px solid green;
+    padding: 300px 200px;
+    font-size:20px;
+}

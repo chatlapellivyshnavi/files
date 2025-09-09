@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basic grids</title>
+    <style>
+        .container{
+              display: grid;
+              grid-template-columns: 1fr 1fr 2fr;
+              grid-template-rows: 1fr 1fr 1fr;
+              grid-template-areas: "box1 box2 box3"
+                                   "box1 box4 box5"
+                                   "box6 box4 box5";
+              padding: 100px 100px;                     
+        }
+        .grid{
+            background-color: gray; 
+            height: auto;
+            width:auto;
+            border-color: black;
+            border-width: 5px;
+            border-style:solid;
+        }
+        .grid1{
+            grid-area:box1;
+        }
+        .grid2{
+            grid-area:box2;
+        }
+        .grid3{
+            grid-area:box3;
+        }
+        .grid4{
+            grid-area:box4;
+        }
+        .grid5{
+            grid-area:box5;
+        }
+        .grid=6{
+            grid-area:box6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="grid grid1">box-1</div>
+        <div class="grid grid2">box-2</div>
+        <div class="grid grid3">box-3</div>
+        <div class="grid grid4">box-4</div>
+        <div class="grid grid5">box-5</div>
+        <div class="grid grid6">box-6</div>
+    </div>
+</body>
+</html>
